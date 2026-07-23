@@ -1,0 +1,245 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Homespace 社区想法回复</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#1d1d1f;--dim:#6e6e73;--line:#e3e3e6;--bg:#fff;--bg2:#f5f5f7;--blue:#0071e3}
+body{background:var(--bg);color:var(--ink);
+font-family:-apple-system,"SF Pro Display","PingFang SC","HarmonyOS Sans SC",
+"Microsoft YaHei","Segoe UI",system-ui,sans-serif;
+-webkit-font-smoothing:antialiased;line-height:1.6}
+.inner{max-width:1060px;margin:0 auto;padding:0 26px}
+
+.hero{padding:110px 0 84px;text-align:center;background:var(--bg)}
+.hero h1{font-size:clamp(40px,6.2vw,74px);font-weight:700;letter-spacing:-.03em;line-height:1.08}
+.hero .sub{margin-top:22px;font-size:clamp(17px,2vw,22px);color:var(--dim);
+max-width:640px;margin-left:auto;margin-right:auto;font-weight:400}
+.hero .big{margin-top:44px;font-size:clamp(66px,11vw,132px);font-weight:700;
+letter-spacing:-.045em;background:linear-gradient(180deg,#1d1d1f 20%,#8e8e93);
+-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1}
+.hero .bigl{font-size:15px;color:var(--dim);letter-spacing:.04em;margin-top:2px}
+
+.stats{background:var(--bg2);padding:64px 0}
+.statgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px}
+.stat{background:#fff;border-radius:20px;padding:30px 22px;text-align:center}
+.stat .num{font-size:44px;font-weight:700;letter-spacing:-.03em;line-height:1.1}
+.stat .lab{margin-top:8px;font-size:13.5px;color:var(--dim)}
+.num.g{color:#1d8a3f}.num.y{color:#b06d00}.num.o{color:#0071e3}
+.num.q{color:#7a5bd6}.num.r{color:#c0392b}.num.n{color:#8e8e93}
+
+.bar{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.82);
+backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--line)}
+.bar .inner{display:flex;gap:8px;flex-wrap:wrap;padding-top:13px;padding-bottom:13px;
+align-items:center;justify-content:center}
+.fb{font:inherit;font-size:13.5px;border:1px solid var(--line);background:#fff;
+color:var(--ink);border-radius:999px;padding:7px 16px;cursor:pointer;
+transition:.18s;white-space:nowrap}
+.fb:hover{border-color:#c7c7cc}
+.fb.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+
+.cat{padding:74px 0 10px}
+.cat:nth-of-type(even){background:var(--bg2)}
+.cat h2{font-size:clamp(27px,3.6vw,40px);font-weight:700;letter-spacing:-.025em;
+margin-bottom:26px}
+.rows{background:#fff;border-radius:20px;overflow:hidden;
+box-shadow:0 1px 3px rgba(0,0,0,.05),0 10px 40px rgba(0,0,0,.045)}
+.cat:nth-of-type(even) .rows{box-shadow:0 1px 3px rgba(0,0,0,.06),0 10px 44px rgba(0,0,0,.07)}
+.row{display:grid;grid-template-columns:62px minmax(0,1fr) 132px minmax(0,1.15fr);
+gap:18px;align-items:start;padding:22px 26px;border-bottom:1px solid #f0f0f2}
+.row:last-child{border-bottom:0}
+.row.hide{display:none}
+.n{color:#c7c7cc;font-size:13px;font-weight:600;letter-spacing:.03em;
+font-variant-numeric:tabular-nums;padding-top:3px}
+.idea{font-size:16.5px;font-weight:600;letter-spacing:-.01em}
+.det{margin-top:8px;font-size:14px;color:#6e6e73;line-height:1.65}
+.who{margin-top:9px;font-size:12.5px;color:#a1a1a6}
+.ans{font-size:15px;color:#3a3a3c}
+.pill{justify-self:start;font-size:12.5px;font-weight:600;border-radius:999px;
+padding:5px 13px;white-space:nowrap;line-height:1.45}
+.g{background:#e7f6ec;color:#1d8a3f}
+.y{background:#fdf1dd;color:#a56800}
+.o{background:#e8f2fe;color:#0062c4}
+.q{background:#f0ebfd;color:#6a4bcc}
+.r{background:#fdeceb;color:#b83227}
+.n{background:#f2f2f4;color:#7a7a80}
+
+.note{background:var(--bg2);padding:78px 0 96px;text-align:center}
+.note p{max-width:680px;margin:0 auto;font-size:17px;color:var(--dim)}
+.note .th{font-size:clamp(26px,3.4vw,38px);font-weight:700;color:var(--ink);
+letter-spacing:-.025em;margin-bottom:16px}
+
+@media(max-width:880px){
+.row{grid-template-columns:44px minmax(0,1fr);gap:10px}
+.n{grid-row:1}.mid{grid-column:2}
+.pill{grid-column:2;margin-top:10px}
+.ans{grid-column:2;margin-top:8px}
+}
+</style></head><body>
+
+<header class="hero"><div class="inner">
+<h1>你们的想法，我们逐条看过了</h1>
+<p class="sub">社区提了很多建议。我们没有挑着回答，而是一条一条过了一遍，
+说清楚哪些正在做，哪些还在讨论，哪些会用别的方式实现，哪些暂时不做。</p>
+<div class="big">129</div><div class="bigl">条建议 · 68 位玩家</div>
+</div></header>
+
+<section class="stats"><div class="inner"><div class="statgrid"><div class="stat"><div class="num g">53</div><div class="lab">正在做</div></div><div class="stat"><div class="num y">36</div><div class="lab">在讨论</div></div><div class="stat"><div class="num o">17</div><div class="lab">已有或另有做法</div></div><div class="stat"><div class="num q">9</div><div class="lab">想请你再说说</div></div><div class="stat"><div class="num r">5</div><div class="lab">暂不打算做</div></div><div class="stat"><div class="num n">9</div><div class="lab">还没来得及讨论</div></div></div></div></section>
+
+<nav class="bar"><div class="inner">
+<button class="fb on" data-f="all">全部</button><button class="fb" data-f="green">正在做</button><button class="fb" data-f="yellow">在讨论</button><button class="fb" data-f="other">已有或另有做法</button><button class="fb" data-f="question">想请你再说说</button><button class="fb" data-f="red">暂不打算做</button>
+</div></nav>
+
+<section class="cat"><div class="inner"><h2>社交与社区</h2><div class="rows"><div class="row" data-s="green"><div class="n">001</div><div class="mid"><div class="idea">下载量与评分排行榜，定期举办建筑比赛</div><div class="who">пуническ кан☭</div></div><div class="pill g">正在做</div><div class="ans">有计划，我们在想怎么做得更好。</div></div>
+<div class="row" data-s="green"><div class="n">002</div><div class="mid"><div class="idea">社交系统和好友系统</div><div class="who">Nox</div></div><div class="pill g">正在做</div><div class="ans">好友系统一定会有。社交系统还在定：是每个小游戏各自排行，还是做一个总榜。</div></div>
+<div class="row" data-s="other"><div class="n">003</div><div class="mid"><div class="idea">联机进房间前能看到需要哪些模组</div><div class="who">hjjiop</div></div><div class="pill o">已有或另有做法</div><div class="ans">我们这边的做法不一样。大概不会有传统意义上的模组，每个人都有自己已经做好的空间。进别人的空间不用下载任何东西，你一定能进得去，区别只在显示上。</div></div>
+<div class="row" data-s="green"><div class="n">004</div><div class="mid"><div class="idea">把社区里最好的模组收进游戏</div><div class="who">哈哈熊</div></div><div class="pill g">正在做</div><div class="ans">百分之百。创意工坊就是为这个准备的。</div></div>
+<div class="row" data-s="yellow"><div class="n">005</div><div class="mid"><div class="idea">预览别人的房间</div><div class="det">联机时可以先用上帝视角从上往下看看别人房间里的建筑。</div><div class="who">hjjiop</div></div><div class="pill y">在讨论</div><div class="ans">从上往下看整个房子，可能会挺有意思。我们在讨论。</div></div>
+<div class="row" data-s="green"><div class="n">006</div><div class="mid"><div class="idea">本地化由社区来做</div><div class="who">哈哈熊</div></div><div class="pill g">正在做</div><div class="ans">正在做。</div></div>
+<div class="row" data-s="green"><div class="n">007</div><div class="mid"><div class="idea">联机时可以同时建造</div><div class="who">不知名路人</div></div><div class="pill g">正在做</div><div class="ans">百分之百，已经在做了。</div></div>
+<div class="row" data-s="green"><div class="n">008</div><div class="mid"><div class="idea">重要日子的提醒</div><div class="det">到某个特别的日子之前会提前提醒，提示放在显眼但不碍事的位置；这个功能可以开、可以关、可以自己设置。</div><div class="who">小火FIRE</div></div><div class="pill g">正在做</div><div class="ans">可以，没问题。</div></div>
+<div class="row" data-s="green"><div class="n">009</div><div class="mid"><div class="idea">节日活动</div><div class="det">在特定的日子发放特别的物品，用来帮朋友把家里布置成节日的样子，比如生日或者新年。</div><div class="who">小火FIRE</div></div><div class="pill g">正在做</div><div class="ans">是的，我们也是这么想的。</div></div>
+<div class="row" data-s="question"><div class="n">010</div><div class="mid"><div class="idea">不同建筑有不同的权限</div><div class="who">哈哈熊</div></div><div class="pill q">想请你再说说</div><div class="ans">没太看懂具体指什么，能再说说吗。</div></div>
+<div class="row" data-s="green"><div class="n">011</div><div class="mid"><div class="idea">把玩家的建筑收进游戏</div><div class="det">最好的建筑会变成公共场所：显示作者，也可以点赞，这样大家有了更方便认识彼此的地方。</div><div class="who">倪泥</div></div><div class="pill g">正在做</div><div class="ans">会有。本质上还是创意工坊那套，我们就打算这么做。</div></div>
+<div class="row" data-s="yellow"><div class="n">012</div><div class="mid"><div class="idea">支持玩家自建服务器</div><div class="det">可以直接用 IP 连接，也可以把服务器设成公开的；随时在私人和公开之间切换；有 op（管理员）；有控制台，可以在里面执行指令。</div><div class="who">HyphenZero</div></div><div class="pill y">在讨论</div><div class="ans">我们在想服务器怎么做更好。</div></div>
+<div class="row" data-s="green"><div class="n">013</div><div class="mid"><div class="idea">可以互相分享的房屋图纸</div><div class="det">玩家之间可以互相传自己的方案，但只以图纸的形式，导入的人还是要自己一件一件摆。</div><div class="who">come to an end</div></div><div class="pill g">正在做</div><div class="ans">很有意思的想法，我们自己也想做。</div></div>
+<div class="row" data-s="yellow"><div class="n">014</div><div class="mid"><div class="idea">加酒馆、迪厅这类公共休闲场所</div><div class="det">做一些娱乐和公共场所的预设。</div><div class="who">甲离子hoh</div></div><div class="pill y">在讨论</div><div class="ans">我们想做几个基础的，但主要的想法是：社区自己会建出他们想聚会的地方。</div></div>
+<div class="row" data-s="other"><div class="n">015</div><div class="mid"><div class="idea">联机进入别人世界时无缝过渡</div><div class="det">类似虫洞或者开门的效果：门后或虫洞那边提前把对方的建筑加载好，进去时没有加载画面，两边的建筑无缝衔接。</div><div class="who">JustPureH2O</div></div><div class="pill o">已有或另有做法</div><div class="ans">大概会更朴素一些，就是普通地加载进对方的地图。</div></div>
+<div class="row" data-s="yellow"><div class="n">016</div><div class="mid"><div class="idea">按建筑年代区分的传送方式</div><div class="det">现代可以是电脑：打开一个放着视频的房间，点播放就直接传送过去；中世纪可以是法杖或者魔法书；科幻里是传送门。这样传送更有代入感，也把不同的建筑风格和年代串了起来，当然用不用都可以。</div><div class="who">Cleo</div></div><div class="pill y">在讨论</div><div class="ans">我们会想想。</div></div></div></div></section>
+<section class="cat"><div class="inner"><h2>建造工具</h2><div class="rows"><div class="row" data-s="yellow"><div class="n">017</div><div class="mid"><div class="idea">游戏内的建筑编辑器</div><div class="det">用来做大改动和批量建造的工具。</div><div class="who">SuiSheng</div></div><div class="pill y">在讨论</div><div class="ans">有意思。</div></div>
+<div class="row" data-s="green"><div class="n">018</div><div class="mid"><div class="idea">建筑图纸</div><div class="det">图纸作者把它发到 Steam 创意工坊或者官网，用户直接下载，或者用图纸码来传。</div><div class="who">何意味</div></div><div class="pill g">正在做</div><div class="ans">是的，我们已经讨论过，我们感兴趣。</div></div>
+<div class="row" data-s="green"><div class="n">019</div><div class="mid"><div class="idea">房屋备注牌</div><div class="det">一块浮空的牌子，可以往里面加文字或者图片。</div><div class="who">叶清Yeqing（Gary）</div></div><div class="pill g">正在做</div><div class="ans">这种牌子我自己也想要。</div></div>
+<div class="row" data-s="green"><div class="n">020</div><div class="mid"><div class="idea">在游戏里简单编辑模型</div><div class="det">用来做家具。</div><div class="who">HAOJINGZHE</div></div><div class="pill g">正在做</div><div class="ans">是的，我们也是这么想的，想把它做得更简单。</div></div>
+<div class="row" data-s="green"><div class="n">021</div><div class="mid"><div class="idea">不同建筑类型的预设</div><div class="det">做不同街区的道路预设，让玩家沿着路建，参与建造的人共用一张地图。</div><div class="who">甲离子hoh</div></div><div class="pill g">正在做</div><div class="ans">会有。</div></div>
+<div class="row" data-s="question"><div class="n">022</div><div class="mid"><div class="idea">保存建筑与家具的分组</div><div class="det">像 PowerPoint 里的组合功能：选中几个元素合成一组，方便保存和复制。</div><div class="who">MingYAn</div></div><div class="pill q">想请你再说说</div><div class="ans">没看懂具体的意义，能再详细说说吗。</div></div>
+<div class="row" data-s="question"><div class="n">023</div><div class="mid"><div class="idea">按比例点吸附，合并选中的点和边</div><div class="who">倪泥</div></div><div class="pill q">想请你再说说</div><div class="ans">没太看懂，能再说说吗。</div></div>
+<div class="row" data-s="other"><div class="n">024</div><div class="mid"><div class="idea">非标准表面上的贴图</div><div class="who">倪泥</div></div><div class="pill o">已有或另有做法</div><div class="ans">我们本来就有很多非标准的表面。</div></div>
+<div class="row" data-s="question"><div class="n">025</div><div class="mid"><div class="idea">对整栋房子的整体操作</div><div class="det">可以把建好的房子整个抬起来挪位置。可以把某一层单独抽出来带走。房子可以浮在空中。建好的房子可以整体缩放。建好的房子可以收进背包。选中的房子可以整体复制粘贴。自己建好的房子可以上传，做成一张在线地图。</div><div class="who">罗兰_luolan</div></div><div class="pill q">想请你再说说</div><div class="ans">有一部分会实现，就是在线地图。但你完整的想法我们没看明白，能再讲讲吗。</div></div>
+<div class="row" data-s="green"><div class="n">026</div><div class="mid"><div class="idea">构件的面层与中间层设置</div><div class="det">一部分构件可以设置面层：花纹、厚度、材质。</div><div class="who">半乳糖酸</div></div><div class="pill g">正在做</div><div class="ans">有意思的想法，我们很喜欢。</div></div>
+<div class="row" data-s="question"><div class="n">027</div><div class="mid"><div class="idea">在游戏里创建构件族并上传</div><div class="det">玩家用内置的构件族，也可以自己创建，上传之后别人也能用。</div><div class="who">半乳糖酸</div></div><div class="pill q">想请你再说说</div><div class="ans">没看懂说的是哪一类构件。</div></div>
+<div class="row" data-s="green"><div class="n">028</div><div class="mid"><div class="idea">构件注释</div><div class="det">可以自己编辑构件的标注和备注，方便自己和别人查看，也方便做说明记录。</div><div class="who">半乳糖酸</div></div><div class="pill g">正在做</div><div class="ans">我们在想这件事，某种程度上已经有了：每个构件上都写着它是什么。</div></div>
+<div class="row" data-s="green"><div class="n">029</div><div class="mid"><div class="idea">大型建筑的材质预设</div><div class="det">做墙体、坡度、室内、管道等等的预设。</div><div class="who">甲离子hoh</div></div><div class="pill g">正在做</div><div class="ans">这个有。</div></div>
+<div class="row" data-s="green"><div class="n">030</div><div class="mid"><div class="idea">程序化建筑构件</div><div class="det">提供各种建筑部件，每一部分的参数都能自由调整：基础的长宽高、厚度、弯曲度、踢脚线的高度和形状、窗户的数量和高度；门窗同样可以程序化设计：材质、表面纹理、开启方式、合页的类型和数量、把手的形状；另外也提供做好的墙体、门窗预设，供挑选和参考。</div><div class="who">挂在舰桥上的华法琳</div></div><div class="pill g">正在做</div><div class="ans">会是这样。</div></div></div></div></section>
+<section class="cat"><div class="inner"><h2>装饰与家具</h2><div class="rows"><div class="row" data-s="green"><div class="n">031</div><div class="mid"><div class="idea">各种玻璃</div><div class="who">hjjiop</div></div><div class="pill g">正在做</div><div class="ans">会有。</div></div>
+<div class="row" data-s="other"><div class="n">032</div><div class="mid"><div class="idea">增强家具的可交互性</div><div class="who">丰饶令使（被啊哈拐走版）</div></div><div class="pill o">已有或另有做法</div><div class="ans">我们的家具交互已经很强了。</div></div>
+<div class="row" data-s="other"><div class="n">033</div><div class="mid"><div class="idea">各种灯具与光源</div><div class="who">倪泥</div></div><div class="pill o">已有或另有做法</div><div class="ans">灯非常多。</div></div>
+<div class="row" data-s="green"><div class="n">034</div><div class="mid"><div class="idea">可摆放物品的不同状态</div><div class="det">掀开的被子、晾着的衣服、吃了一半的饭、随手扔着的拖鞋。</div><div class="who">倪泥</div></div><div class="pill g">正在做</div><div class="ans">是的，会有。</div></div>
+<div class="row" data-s="other"><div class="n">035</div><div class="mid"><div class="idea">相框、画框或屏幕，用来显示图片和视频</div><div class="det">玩家可以打开本地文件，把内容加到空白的表面上，支持 .jpg 和 .mp4。</div><div class="who">我半夜删你工程</div></div><div class="pill o">已有或另有做法</div><div class="ans">画作我们已经有了，想放什么都可以自己加载。</div></div>
+<div class="row" data-s="yellow"><div class="n">036</div><div class="mid"><div class="idea">可自定义贴图的物件</div><div class="det">给这类物件内置几种形状模式（球体、圆柱……）。</div><div class="who">太有格调了</div></div><div class="pill y">在讨论</div><div class="ans">球体、圆柱这些。挺有意思的想法。</div></div>
+<div class="row" data-s="other"><div class="n">037</div><div class="mid"><div class="idea">光照</div><div class="det">自然光的时间和强度可调，灯光亮度可调。</div><div class="who">闪烁的光芒</div></div><div class="pill o">已有或另有做法</div><div class="ans">我们的光照做得不错，在这上面下了很多功夫。</div></div>
+<div class="row" data-s="question"><div class="n">038</div><div class="mid"><div class="idea">没有灯具模型的特殊光源</div><div class="who">冷冻鸡块</div></div><div class="pill q">想请你再说说</div><div class="ans">没看懂具体是怎么实现的，能再说说吗。</div></div>
+<div class="row" data-s="red"><div class="n">039</div><div class="mid"><div class="idea">镜子</div><div class="who">哈哈熊</div></div><div class="pill r">暂不打算做</div><div class="ans">说实话，镜子挺难做的。</div></div>
+<div class="row" data-s="green"><div class="n">040</div><div class="mid"><div class="idea">画笔、白板、便签</div><div class="who">倪泥</div></div><div class="pill g">正在做</div><div class="ans">便签我们会做。</div></div>
+<div class="row" data-s="yellow"><div class="n">041</div><div class="mid"><div class="idea">把电脑和手机做成可用物件</div><div class="det">在电脑和手机上可以看社区玩家的消息、买东西等等。</div><div class="who">hjjiop</div></div><div class="pill y">在讨论</div><div class="ans">好想法，我们在想怎么做更好。</div></div>
+<div class="row" data-s="green"><div class="n">042</div><div class="mid"><div class="idea">会随时间变化的材质</div><div class="det">生锈的铁、剥落的墙皮之类。</div><div class="who">hjjiop</div></div><div class="pill g">正在做</div><div class="ans">挺难，但我们有计划。菜园、动物、树木都会随时间变化。</div></div>
+<div class="row" data-s="green"><div class="n">043</div><div class="mid"><div class="idea">会动的家具</div><div class="det">比如养着小鱼的浴缸。</div><div class="who">领带azk</div></div><div class="pill g">正在做</div><div class="ans">我们会有水族箱。</div></div>
+<div class="row" data-s="yellow"><div class="n">044</div><div class="mid"><div class="idea">猎人小屋风格的装饰</div><div class="who">全宇宙超级无敌狂暴大奶龙</div></div><div class="pill y">在讨论</div><div class="ans">很好的想法。</div></div>
+<div class="row" data-s="other"><div class="n">045</div><div class="mid"><div class="idea">粗野主义风格的建筑</div><div class="who">希声岚音</div></div><div class="pill o">已有或另有做法</div><div class="ans">这个社区自己就会建出来。</div></div>
+<div class="row" data-s="green"><div class="n">046</div><div class="mid"><div class="idea">用种植和制作得到的装饰</div><div class="det">金银花、豌豆（可以入菜也可以入药）／凌霄、紫藤这类藤本可以做墙面装饰／水体造景（苔藓）／绣球、月季、蔷薇（插瓶、装饰、出售、送给别的玩家）／另见「玩法与娱乐」：养花分野花和高级花两大类，一段时间内只需要种一次（露地栽培），开花后可以采下做成鲜花或干花，用作家居装饰或者出售。</div><div class="who">江尚寒</div></div><div class="pill g">正在做</div><div class="ans">很好的想法，我们会朝这个方向做。</div></div>
+<div class="row" data-s="yellow"><div class="n">047</div><div class="mid"><div class="idea">屋内可以造有鱼游动的透明管道</div><div class="det">用玻璃或亚克力做的墙、管道和地板，用来展示（也就是炫耀）钓到的鱼，甚至可以造一个水下水族馆。</div><div class="who">初音</div></div><div class="pill y">在讨论</div><div class="ans">不太寻常，但我喜欢。谢谢，这是个好点子。</div></div>
+<div class="row" data-s="green"><div class="n">048</div><div class="mid"><div class="idea">可自行加载视频的电视，以及有空间感的音响系统</div><div class="det">希望有电视剧，电视里可以自己加载视频流或多媒体（包括本地文件）。希望有音响系统，让声音在不同位置听起来不一样（声学物理），营造氛围。</div><div class="who">tflyqw</div></div><div class="pill g">正在做</div><div class="ans">电视我们正在做。</div></div>
+<div class="row" data-s="yellow"><div class="n">049</div><div class="mid"><div class="idea">程序化家具</div><div class="det">希望一部分家具，最好是全部家具，都能程序化调整：玩家用程序化工具改每一部分的尺寸、五金和材质，甚至不局限于方形，可以用节点改变轮廓，比如做一张拉长的六边形床；另外也提供用程序化部件拼好的成品家具，供挑选和参考。</div><div class="who">挂在舰桥上的华法琳</div></div><div class="pill y">在讨论</div><div class="ans">我们会想想。</div></div></div></div></section>
+<section class="cat"><div class="inner"><h2>玩法与娱乐</h2><div class="rows"><div class="row" data-s="other"><div class="n">050</div><div class="mid"><div class="idea">独立于建造之外的生活模式</div><div class="det">包括宠物、做饭、购物、商店、种植、农场、钓鱼等等。</div><div class="who">Redersha</div></div><div class="pill o">已有或另有做法</div><div class="ans">不会做成和建造分开的独立模式。你就是建好房子，然后在里面完整地生活，你写的那些都有：做饭、购物、商店。当然也可以完全不建。</div></div>
+<div class="row" data-s="green"><div class="n">051</div><div class="mid"><div class="idea">桌游小游戏</div><div class="det">比如经典的克苏鲁跑团、卡牌桌游。牌背和牌面可以用游戏里的元素来做。如果游戏里能选好几种桌游，联机时也会更有意思。</div><div class="who">花佰胧</div></div><div class="pill g">正在做</div><div class="ans">很棒的东西。桌游我们想做很多，也想把它开放到创意工坊，让每个人做自己的设定。</div></div>
+<div class="row" data-s="red"><div class="n">052</div><div class="mid"><div class="idea">躲猫猫小游戏</div><div class="det">玩家可以假装成房间里的一件物品，其他人来找。</div><div class="who">黄飞鸿</div></div><div class="pill r">暂不打算做</div><div class="ans">在我们的机制里比较难，不太合适。</div></div>
+<div class="row" data-s="other"><div class="n">053</div><div class="mid"><div class="idea">创意工坊里的娱乐地图</div><div class="det">通过创意工坊收集娱乐地图，也就是玩家自己做的世界：跑酷、冒险、迷宫。</div><div class="who">Redersha</div></div><div class="pill o">已有或另有做法</div><div class="ans">我们会把它交给社区。</div></div>
+<div class="row" data-s="yellow"><div class="n">054</div><div class="mid"><div class="idea">用轻量脚本语言做娱乐玩法</div><div class="det">用脚本控制 NPC 的行为等等：门槛比模组低，上限比娱乐地图高。</div><div class="who">Redersha</div></div><div class="pill y">在讨论</div><div class="ans">可以，我们会想想。</div></div>
+<div class="row" data-s="green"><div class="n">055</div><div class="mid"><div class="idea">任务模式</div><div class="det">有做好的建筑，可以在里面领一个「建造任务」，然后去空地上建自己的。</div><div class="who">罗兰_luolan</div></div><div class="pill g">正在做</div><div class="ans">这会是主玩法循环的一部分，我们也是这么想的。</div></div>
+<div class="row" data-s="yellow"><div class="n">056</div><div class="mid"><div class="idea">三种游戏模式</div><div class="det">生活模式包含娱乐玩法，见上。建造模式里做建造和地形编辑。进阶模式在建造模式基础上深化，加入更多专业功能，包括与专业软件的导入导出。</div><div class="who">Redersha</div></div><div class="pill y">在讨论</div><div class="ans">我们在想怎么做更合适。</div></div>
+<div class="row" data-s="other"><div class="n">057</div><div class="mid"><div class="idea">一点体育运动</div><div class="det">能和别人一起玩点简单的运动。</div><div class="who">hjjiop</div></div><div class="pill o">已有或另有做法</div><div class="ans">这要看社区。</div></div>
+<div class="row" data-s="yellow"><div class="n">058</div><div class="mid"><div class="idea">楼梯、滑梯、游乐设施、水上乐园、鬼屋</div><div class="who">倪泥</div></div><div class="pill y">在讨论</div><div class="ans">有意思的机制。水上乐园我自己也喜欢。</div></div>
+<div class="row" data-s="green"><div class="n">059</div><div class="mid"><div class="idea">更多棋牌：象棋、围棋、五子棋、井字棋、麻将</div><div class="det">象棋、围棋、五子棋、井字棋、麻将。</div><div class="who">倪泥</div></div><div class="pill g">正在做</div><div class="ans">麻将已经做好了，象棋有了，井字棋我们会加。</div></div>
+<div class="row" data-s="green"><div class="n">060</div><div class="mid"><div class="idea">加宠物</div><div class="det">猫、狗、啮齿类、兔子、鸟、爬行动物，还有马，马可以既是宠物也是坐骑。</div><div class="who">幻想霞光</div></div><div class="pill g">正在做</div><div class="ans">宠物挺难做，但我们非常想加。</div></div>
+<div class="row" data-s="green"><div class="n">061</div><div class="mid"><div class="idea">机制融合</div><div class="det">［养殖与种植＋厨房］桑树（结果）＋养蚕（产丝，可以做衣服等）＋池塘养鱼（可钓可做菜）＝桑基鱼塘，稻田（产粮）＋鱼；／［种植＋厨房］蔬菜里可以选种特别的香料植物，用来做调料或药材。／［种植＋装饰］分野花和高级花两大类（获取和制作给的分数不同）；一段时间内只需种一次（露地不用天天浇水，盆栽要看土干不干）；开花后可以留作景观，或者采下做成家居装饰（藤本墙饰、苔藓水景、插瓶），或者出售（鲜花和干花），或者送人（增加与玩家的好感度）／［自然采集与拍照＋狩猎、采集、养殖］各种动物会来到玩家的院子（比如鸟、昆虫），玩家也可以去不同区域探索（植物、蘑菇）。通过观察生物或者狩猎采集，玩家可以补全图鉴（解锁成就）／［种植、养殖、采集＋社交］玩家可以把采集和制作的物品、拍的照片送给别的玩家，还能附上一张便条（书信系统）</div><div class="who">江尚寒</div></div><div class="pill g">正在做</div><div class="ans">很棒的想法，我很喜欢。</div></div>
+<div class="row" data-s="green"><div class="n">062</div><div class="mid"><div class="idea">能打开网站和应用的电子屏</div><div class="who">sd_kfz08_114514</div></div><div class="pill g">正在做</div><div class="ans">正在做。</div></div>
+<div class="row" data-s="green"><div class="n">063</div><div class="mid"><div class="idea">烟花</div><div class="det">就是字面意义上的烟花。</div><div class="who">风栉</div></div><div class="pill g">正在做</div><div class="ans">听起来很棒。我们在做。</div></div>
+<div class="row" data-s="other"><div class="n">064</div><div class="mid"><div class="idea">你画我猜</div><div class="det">多人接龙模式，可以和朋友组队，也可以和陌生人联机。</div><div class="who">cbm</div></div><div class="pill o">已有或另有做法</div><div class="ans">可以交给创意工坊。</div></div>
+<div class="row" data-s="yellow"><div class="n">065</div><div class="mid"><div class="idea">可以酿酒、做醋、做蜂蜜</div><div class="det">过程中有教学提示，成品的品质取决于熟练度、原料品质和天气。</div><div class="who">cbm</div></div><div class="pill y">在讨论</div><div class="ans">不错的机制。</div></div>
+<div class="row" data-s="yellow"><div class="n">066</div><div class="mid"><div class="idea">普通望远镜与天文望远镜</div><div class="det">普通望远镜只用来看远处。朝上看可以看天空，观测宇宙走探索模式，新发现的地点可以拍照存进相册，通过探索推进进度。</div><div class="who">cbm</div></div><div class="pill y">在讨论</div><div class="ans">挺有意思。</div></div>
+<div class="row" data-s="green"><div class="n">067</div><div class="mid"><div class="idea">钓鱼需要单独的奖励</div><div class="det">每条钓到的鱼都记录准确的时间、地点和重量（跑掉的也可以记）。钓鱼难度可调：比如保证多少分钟内必定咬钩、保证不低于多少公斤，这些也写在鱼上。这样的鱼可以挂在钩子上当装饰，用准星对准就能看数据；或者养在水族箱里，对准水族箱或箱上的牌子看信息。</div><div class="who">jlwly</div></div><div class="pill g">正在做</div><div class="ans">钓鱼我们在单独打磨，这是很重要的机制。</div></div>
+<div class="row" data-s="yellow"><div class="n">068</div><div class="mid"><div class="idea">建筑抗灾能力评估</div><div class="det">通过模拟各种自然灾害，检验建筑的抗性。</div><div class="who">挂在舰桥上的华法琳</div></div><div class="pill y">在讨论</div><div class="ans">有意思的机制。</div></div>
+<div class="row" data-s="red"><div class="n">069</div><div class="mid"><div class="idea">官方加入机关陷阱，以及可选的坠落与受伤系统</div><div class="det">方便玩家在自己的建筑里放各种机关和陷阱，设计冒险地图，让别的玩家来闯。</div><div class="who">黄飞鸿和loowi</div></div><div class="pill r">暂不打算做</div><div class="ans">我们不是生存游戏，我们是建造游戏。</div></div></div></div></section>
+<section class="cat"><div class="inner"><h2>环境与自然</h2><div class="rows"><div class="row" data-s="green"><div class="n">070</div><div class="mid"><div class="idea">树木系统与世界树</div><div class="det">树的种类、高度、大小都可调（世界树），希望能到 300 米以上。</div><div class="who">hjjiop</div></div><div class="pill g">正在做</div><div class="ans">我们的树做得很细，也一直在打磨。</div></div>
+<div class="row" data-s="green"><div class="n">071</div><div class="mid"><div class="idea">丰富的天气与昼夜变化</div><div class="det">昼夜可以设成固定时间，也可以和当地时间同步；日出、日落、朝霞晚霞、极光、流星雨等等。</div><div class="who">3xg233</div></div><div class="pill g">正在做</div><div class="ans">这块我们做得很活。</div></div>
+<div class="row" data-s="yellow"><div class="n">072</div><div class="mid"><div class="idea">加桥</div><div class="who">hjjiop</div></div><div class="pill y">在讨论</div><div class="ans">桥挺有意思的，得好好想想。</div></div>
+<div class="row" data-s="question"><div class="n">073</div><div class="mid"><div class="idea">自定义天空盒，支持创意工坊</div><div class="who">王</div></div><div class="pill q">想请你再说说</div><div class="ans">没看懂 skybox 指的是什么，可能是翻译的问题，能再说说吗。</div></div>
+<div class="row" data-s="question"><div class="n">074</div><div class="mid"><div class="idea">内置几套天空盒</div><div class="who">GoodJoe</div></div><div class="pill q">想请你再说说</div><div class="ans">同样没看懂。</div></div>
+<div class="row" data-s="other"><div class="n">075</div><div class="mid"><div class="idea">随地图生成的建筑与遗迹</div><div class="det">加入和地图绑定的遗迹：沙漠里的金字塔、湖边的渔夫小屋、山里的巨人房间、曾经住过人的洞穴；同时保留玩家改造它们的可能。</div><div class="who">甲离子hoh</div></div><div class="pill o">已有或另有做法</div><div class="ans">我们会交给创意工坊。</div></div>
+<div class="row" data-s="green"><div class="n">076</div><div class="mid"><div class="idea">加各种动物</div><div class="det">家畜、宠物，以及只在特定区域出现的动物。</div><div class="who">甲离子hoh</div></div><div class="pill g">正在做</div><div class="ans">动物正在做。</div></div>
+<div class="row" data-s="other"><div class="n">077</div><div class="mid"><div class="idea">加极端天气</div><div class="det">龙卷风、雷暴大雨、台风、沙尘暴、辐射污染、海啸等等。</div><div class="who">甲离子hoh</div></div><div class="pill o">已有或另有做法</div><div class="ans">天气我们有，而且可以调。</div></div>
+<div class="row" data-s="other"><div class="n">078</div><div class="mid"><div class="idea">更贴合地区气候的建筑</div><div class="det">热带墙体薄，寒带墙体厚。</div><div class="who">倪泥</div></div><div class="pill o">已有或另有做法</div><div class="ans">气候我们是可以调的。</div></div>
+<div class="row" data-s="green"><div class="n">079</div><div class="mid"><div class="idea">带人工岩石的地形</div><div class="who">浮生逸</div></div><div class="pill g">正在做</div><div class="ans">地形我们正在做。</div></div>
+<div class="row" data-s="yellow"><div class="n">080</div><div class="mid"><div class="idea">加植物景观</div><div class="who">松烟入墨迟</div></div><div class="pill y">在讨论</div><div class="ans">我们会想想。</div></div>
+<div class="row" data-s="yellow"><div class="n">081</div><div class="mid"><div class="idea">与植物相关联的动物</div><div class="det">夜里的田边和水边：萤火虫（加发光效果）／下雨天和水边：蜻蜓／傍晚和夜里：飞蛾、蝙蝠、猫头鹰／（可选：用萤火虫、蜻蜓这类来防治田里的害虫）</div><div class="who">江尚寒</div></div><div class="pill y">在讨论</div><div class="ans">挺有意思，我喜欢。我们记下了。</div></div>
+<div class="row" data-s="red"><div class="n">082</div><div class="mid"><div class="idea">程序化生成周边地形</div><div class="who">Leawind</div></div><div class="pill r">暂不打算做</div><div class="ans">一开始我们会用做好的地图，地形生成目前还比较难。</div></div>
+<div class="row" data-s="green"><div class="n">083</div><div class="mid"><div class="idea">可调天气与可破坏地形</div><div class="det">1）天气可以自由选择：暴雨、晴天、下雪等等；2）加入可破坏的地形，方便建地下室和其他地下建筑。</div><div class="who">急急急</div></div><div class="pill g">正在做</div><div class="ans">可破坏的地形我们正在做。</div></div>
+<div class="row" data-s="green"><div class="n">084</div><div class="mid"><div class="idea">加常见植物和鸟类</div><div class="det">各种鸟：麻雀、乌鸫、珠颈斑鸠、喜鹊、白头鹎、北红尾鸲、夜鹭之类。哪怕不做飞来飞去的动作，只有原地理羽、抖毛这样几个循环动作也够了／植物除了作物之外，也可以加常见的观赏花草：绿萝、龟背竹、长寿花、文竹、绣球、发财树、各种菊花、多肉之类／最好有带盆和不带盆两种，室内室外都能摆。</div><div class="who">yueeeeee~</div></div><div class="pill g">正在做</div><div class="ans">鸟我们已经有了，而且还在加很多种。</div></div></div></div></section>
+<section class="cat"><div class="inner"><h2>导入与导出</h2><div class="rows"><div class="row" data-s="green"><div class="n">085</div><div class="mid"><div class="idea">从外部导入的角色模型</div><div class="who">q24re24</div></div><div class="pill g">正在做</div><div class="ans">创意工坊里会有各种形象。</div></div>
+<div class="row" data-s="yellow"><div class="n">086</div><div class="mid"><div class="idea">整栋房子导出，支持专业软件</div><div class="det">优先支持通用的三维格式 OBJ 和 FBX（主流建模和装修软件都认），再配一个 JSON 或 XML 数据文件（里面写清墙、门、窗、家具、尺寸、坐标等参数）。</div><div class="who">叶清Yeqing（Gary）</div></div><div class="pill y">在讨论</div><div class="ans">导出我们在考虑。</div></div>
+<div class="row" data-s="yellow"><div class="n">087</div><div class="mid"><div class="idea">导入模型</div><div class="det">允许玩家在单机里自由导入自己的三维模型；如果有联机，就询问进房间的玩家要不要下载这些模型。</div><div class="who">3xg233</div></div><div class="pill y">在讨论</div><div class="ans">导入我们在考虑，这里面东西很多。</div></div>
+<div class="row" data-s="yellow"><div class="n">088</div><div class="mid"><div class="idea">支持导入 IFC 文件</div><div class="det">让 BIM 模型里的信息直接进到游戏里，因为 IFC 格式更通用。</div><div class="who">半乳糖酸</div></div><div class="pill y">在讨论</div><div class="ans">导入我们在考虑，这里面东西很多。</div></div>
+<div class="row" data-s="yellow"><div class="n">089</div><div class="mid"><div class="idea">把房子转成平面图</div><div class="who">辣油</div></div><div class="pill y">在讨论</div><div class="ans">导入和导出我们都在考虑，这里面东西很多。</div></div></div></div></section>
+<section class="cat"><div class="inner"><h2>画面与性能</h2><div class="rows"><div class="row" data-s="green"><div class="n">090</div><div class="mid"><div class="idea">模型的不同渲染风格</div><div class="who">q24re25</div></div><div class="pill g">正在做</div><div class="ans">我们正在做优化。</div></div>
+<div class="row" data-s="green"><div class="n">091</div><div class="mid"><div class="idea">针对不同硬件的画质预设</div><div class="det">低配机器用低画质和简单光照，高配用高画质和复杂光照。</div><div class="who">倪泥</div></div><div class="pill g">正在做</div><div class="ans">我们正在做优化。</div></div>
+<div class="row" data-s="green"><div class="n">092</div><div class="mid"><div class="idea">与场景绑定的特效与动画</div><div class="det">加入特效预设，以及建筑局部出现和消失的动画。</div><div class="who">甲离子hoh</div></div><div class="pill g">正在做</div><div class="ans">我们正在做优化。</div></div>
+<div class="row" data-s="green"><div class="n">093</div><div class="mid"><div class="idea">移动时的镜头晃动</div><div class="who">哈哈熊</div></div><div class="pill g">正在做</div><div class="ans">我们正在做优化。</div></div>
+<div class="row" data-s="green"><div class="n">094</div><div class="mid"><div class="idea">可调的材质参数</div><div class="det">玩家可以调整材质参数，或者自己做材质贴到建筑和家具上，得到自己喜欢的效果。</div><div class="who">z</div></div><div class="pill g">正在做</div><div class="ans">我们正在做优化。</div></div>
+<div class="row" data-s="yellow"><div class="n">095</div><div class="mid"><div class="idea">跨平台支持</div><div class="det">原生支持 Windows、macOS 和 Linux。</div><div class="who">时雨</div></div><div class="pill y">在讨论</div><div class="ans">我们先做 Windows。macOS 和 Linux 我们在努力，但具体什么时候能有，我说不好。</div></div>
+<div class="row" data-s="green"><div class="n">096</div><div class="mid"><div class="idea">第三人称视角</div><div class="who">爱雷坤</div></div><div class="pill g">正在做</div><div class="ans">我们正在做优化。</div></div>
+<div class="row" data-s="green"><div class="n">097</div><div class="mid"><div class="idea">面向社区的工具</div><div class="det">与专业软件对接的插件，以及社区做好的工作流。</div><div class="who">爱雷坤</div></div><div class="pill g">正在做</div><div class="ans">我们正在做优化。</div></div></div></div></section>
+<section class="cat"><div class="inner"><h2>声音与音乐</h2><div class="rows"><div class="row" data-s="yellow"><div class="n">098</div><div class="mid"><div class="idea">会发声的音箱，空间音频</div><div class="det">多个声源混合的空间音频，建筑材质的声学计算。</div><div class="who">3xg233</div></div><div class="pill y">在讨论</div><div class="ans">挺有意思，我喜欢。</div></div>
+<div class="row" data-s="yellow"><div class="n">099</div><div class="mid"><div class="idea">材质、天气与地形对声音的影响</div><div class="who">王</div></div><div class="pill y">在讨论</div><div class="ans">有意思，这种细节我喜欢。</div></div>
+<div class="row" data-s="green"><div class="n">100</div><div class="mid"><div class="idea">可以在游戏里做音乐</div><div class="det">游戏里加入乐器，并支持外部 DAW，把上限抬高。</div><div class="who">倪泥</div></div><div class="pill g">正在做</div><div class="ans">会有，乐器我们有很多种。很快就给大家看钢琴的视频。</div></div>
+<div class="row" data-s="other"><div class="n">101</div><div class="mid"><div class="idea">内置音乐播放器</div><div class="who">GSC高性能玩</div></div><div class="pill o">已有或另有做法</div><div class="ans">已经有了。</div></div>
+<div class="row" data-s="yellow"><div class="n">102</div><div class="mid"><div class="idea">在游戏里听音乐平台的音乐</div><div class="who">洛汀伐特</div></div><div class="pill y">在讨论</div><div class="ans">这块会有版权方面的问题，但我们在想办法。</div></div>
+<div class="row" data-s="green"><div class="n">103</div><div class="mid"><div class="idea">支持 MIDI</div><div class="det">像 Tower Unite 那样：支持 MIDI 输入信号，用 MIDI 键盘弹游戏里的乐器。</div><div class="who">PTXOA馆长</div></div><div class="pill g">正在做</div><div class="ans">是的，我非常喜欢这个。</div></div></div></div></section>
+<section class="cat"><div class="inner"><h2>交通与道路</h2><div class="rows"><div class="row" data-s="green"><div class="n">104</div><div class="mid"><div class="idea">玩家可用的载具</div><div class="who">只是一330</div></div><div class="pill g">正在做</div><div class="ans">车有了。</div></div>
+<div class="row" data-s="yellow"><div class="n">105</div><div class="mid"><div class="idea">可导入模型的静态展示车</div><div class="who">sd_kfz08_114514</div></div><div class="pill y">在讨论</div><div class="ans">我们在想怎么做。</div></div>
+<div class="row" data-s="yellow"><div class="n">106</div><div class="mid"><div class="idea">加电梯</div><div class="det">类似一些私人住宅里的垂直升降梯。</div><div class="who">YLNPF</div></div><div class="pill y">在讨论</div><div class="ans">有意思，但不知道实用性怎么样。</div></div>
+<div class="row" data-s="yellow"><div class="n">107</div><div class="mid"><div class="idea">加可以乘坐的公共交通</div><div class="who">cloverglow</div></div><div class="pill y">在讨论</div><div class="ans">也许这会是我们游戏下一个阶段的事。</div></div>
+<div class="row" data-s="green"><div class="n">108</div><div class="mid"><div class="idea">加沥青路面和其他道路</div><div class="det">可以铺路：沥青、土路、水泥路等等。</div><div class="who">sd_kfz08_114514</div></div><div class="pill g">正在做</div><div class="ans">是的，我们正在做。</div></div>
+<div class="row" data-s="red"><div class="n">109</div><div class="mid"><div class="idea">慢速的空中载具</div><div class="det">比如热气球、飞艇。</div><div class="who">幻想霞光</div></div><div class="pill r">暂不打算做</div><div class="ans">我们的地图目前还比较小。</div></div></div></div></section>
+<section class="cat"><div class="inner"><h2>拍照与录制</h2><div class="rows"><div class="row" data-s="yellow"><div class="n">110</div><div class="mid"><div class="idea">拍照模式</div><div class="det">如果拍照模式的手感和画面能像 Lushfoil Photography Sim 那样就太好了。</div><div class="who">蛋糕网友</div></div><div class="pill y">在讨论</div><div class="ans">我喜欢。</div></div>
+<div class="row" data-s="yellow"><div class="n">111</div><div class="mid"><div class="idea">投影仪</div><div class="det">可以播放预设的视频，也可以播放游戏里录下来的视频。</div><div class="who">倪泥</div></div><div class="pill y">在讨论</div><div class="ans">喜欢。</div></div>
+<div class="row" data-s="green"><div class="n">112</div><div class="mid"><div class="idea">方便的视频导出</div><div class="det">算法自动完成剪辑和运镜，降低门槛。</div><div class="who">IO</div></div><div class="pill g">正在做</div><div class="ans">正在做。</div></div>
+<div class="row" data-s="yellow"><div class="n">113</div><div class="mid"><div class="idea">全局回放</div><div class="det">玩家设定开始和结束时间，回放信息自动记录，可以做简单的运镜并导出视频。（如果游戏内做运镜编辑器太难，也可以把回放文件交给 Blender 之类的软件去剪辑和渲染）</div><div class="who">可可爱爱小萌新</div></div><div class="pill y">在讨论</div><div class="ans">好想法。</div></div>
+<div class="row" data-s="green"><div class="n">114</div><div class="mid"><div class="idea">拍摄时自动切到高画质</div><div class="det">允许把日常游玩和拍摄的画质分开设置。</div><div class="who">Leawind</div></div><div class="pill g">正在做</div><div class="ans">会有的。</div></div></div></div></section>
+<section class="cat"><div class="inner"><h2>AI 与智能家居</h2><div class="rows"><div class="row" data-s="question"><div class="n">115</div><div class="mid"><div class="idea">接入大模型 API 的自定义 NPC，以及剧情模式</div><div class="det">支持接入自己的语言模型 API，让 NPC 通过它生成台词；自己做的 NPC 同样可以在联机里用。再加一个剧情模式，让 NPC 走设定好的对话和剧情。</div><div class="who">jlwly</div></div><div class="pill q">想请你再说说</div><div class="ans">有意思的想法，但具体想要什么我们还没完全弄明白，能再说说吗。</div></div>
+<div class="row" data-s="yellow"><div class="n">116</div><div class="mid"><div class="idea">完整的智能家居</div><div class="det">类似 Apple Home 或者米家，用来控制家里的电器。</div><div class="who">CNBALL</div></div><div class="pill y">在讨论</div><div class="ans">屋子里有人工智能这个想法不错，挺好玩。</div></div></div></div></section>
+<section class="cat"><div class="inner"><h2>教学与成就</h2><div class="rows"><div class="row" data-s="green"><div class="n">117</div><div class="mid"><div class="idea">游戏内的建造教学</div><div class="det">和玩家一起测试和打磨，让新手也能建出比例正常、外观好看、内饰丰富的房子。</div><div class="who">倪泥</div></div><div class="pill g">正在做</div><div class="ans">当然，教学是很重要的一块。</div></div>
+<div class="row" data-s="other"><div class="n">118</div><div class="mid"><div class="idea">解锁新材料的方式</div><div class="det">通过任务来解锁。用了 A 就解锁 B，推着玩家去尝试新材料。尽量把成就之间也串起来。</div><div class="who">罗兰_luolan</div></div><div class="pill o">已有或另有做法</div><div class="ans">主玩法循环我们暂时先不讲，还在打磨。</div></div>
+<div class="row" data-s="yellow"><div class="n">119</div><div class="mid"><div class="idea">图鉴收集</div><div class="det">详见「玩法与娱乐」：各种动物会来到玩家的院子，比如鸟和昆虫。通过观察生物，或者狩猎和采集，玩家把它们拍下来补全图鉴（解锁成就）。</div><div class="who">江尚寒</div></div><div class="pill y">在讨论</div><div class="ans">有意思的机制，挺好玩。</div></div>
+<div class="row" data-s="yellow"><div class="n">120</div><div class="mid"><div class="idea">收集彩蛋</div><div class="det">可以时不时在玩家的建筑旁边、或者玩家建成某样东西之后放一个彩蛋，找到彩蛋就解锁不同的成就。（建议做得有趣一些，这样玩家会更好奇。）还可以搞类似建筑比赛的活动，最后也给成就，比如某某比赛第一名、第二名、第三名。</div><div class="who">Boseaking</div></div><div class="pill y">在讨论</div><div class="ans">彩蛋很有意思，我自己也喜欢。</div></div></div></div></section>
+<section class="cat"><div class="inner"><h2>DLC 扩展</h2><div class="rows"><div class="row" data-s="none"><div class="n">121</div><div class="mid"><div class="idea">DLC《神秘鱼类》</div><div class="det">加入很多海洋生物（头足类、腹足类等）、史前海洋生物、以及变异的（巨大的）海洋生物。</div><div class="who">罗兰_luolan</div></div><div class="pill n">还没来得及讨论</div><div class="ans"></div></div>
+<div class="row" data-s="none"><div class="n">122</div><div class="mid"><div class="idea">DLC《赛博朋克》</div><div class="det">提供新风格的建筑材料、霓虹灯带、深色玻璃、夜间探照灯。</div><div class="who">罗兰_luolan</div></div><div class="pill n">还没来得及讨论</div><div class="ans"></div></div>
+<div class="row" data-s="none"><div class="n">123</div><div class="mid"><div class="idea">各国特色建筑与装饰</div><div class="det">加入各国特色的建筑和装饰，做成 DLC。</div><div class="who">捏捏</div></div><div class="pill n">还没来得及讨论</div><div class="ans"></div></div>
+<div class="row" data-s="none"><div class="n">124</div><div class="mid"><div class="idea">DLC《中世纪》</div><div class="det">加入中世纪风格的墙体、屋顶、家具和装饰，以及相关的功能部件，让玩家不只是设计房子，还能建自己的城堡。</div><div class="who">挂在舰桥上的华法琳</div></div><div class="pill n">还没来得及讨论</div><div class="ans"></div></div></div></div></section>
+<section class="cat"><div class="inner"><h2>其他系统</h2><div class="rows"><div class="row" data-s="none"><div class="n">125</div><div class="mid"><div class="idea">空间传送效果，外面小里面大</div><div class="det">传送效果，「外面看着小，里面很大」。</div><div class="who">领带azk</div></div><div class="pill n">还没来得及讨论</div><div class="ans"></div></div>
+<div class="row" data-s="none"><div class="n">126</div><div class="mid"><div class="idea">动作与姿势编辑器</div><div class="who">爱雷坤</div></div><div class="pill n">还没来得及讨论</div><div class="ans"></div></div>
+<div class="row" data-s="none"><div class="n">127</div><div class="mid"><div class="idea">世界地图</div><div class="who">Flower.</div></div><div class="pill n">还没来得及讨论</div><div class="ans"></div></div>
+<div class="row" data-s="none"><div class="n">128</div><div class="mid"><div class="idea">电力与工业系统</div><div class="who">闹人间</div></div><div class="pill n">还没来得及讨论</div><div class="ans"></div></div>
+<div class="row" data-s="none"><div class="n">129</div><div class="mid"><div class="idea">水系统</div><div class="who">幻想霞光</div></div><div class="pill n">还没来得及讨论</div><div class="ans"></div></div></div></div></section>
+
+<section class="note"><div class="inner">
+<div class="th">谢谢你们</div>
+<p>写得越具体，我们越容易接住。标着「想请你再说说」的几条，是我们真的没看懂，
+不是不想做，欢迎你们再讲讲。「暂不打算做」也不代表想法不好，
+只是它更适合另一种游戏。</p>
+</div></section>
+
+<script>
+document.querySelectorAll('.fb').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.querySelectorAll('.fb').forEach(function(x){x.classList.remove('on')});
+    b.classList.add('on');
+    var f=b.dataset.f;
+    document.querySelectorAll('.row').forEach(function(r){
+      r.classList.toggle('hide', f!=='all' && r.dataset.s!==f);
+    });
+    document.querySelectorAll('.cat').forEach(function(c){
+      var vis=c.querySelectorAll('.row:not(.hide)').length;
+      c.style.display = vis? '' : 'none';
+    });
+  });
+});
+</script>
+</body></html>
